@@ -1,5 +1,5 @@
 import React from 'react';
-import heroImage from '../assets/12.jpeg';
+import heroImage from '../assets/Hero-img.jpg';
 
 export default function Hero({ onBookAppointment, onExploreServices }) {
   // Simple inline styles to avoid creating extra CSS sheets right now
